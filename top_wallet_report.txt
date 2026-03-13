@@ -1,0 +1,217 @@
+======================================================================
+POLYMARKET BTC 15-MINUTE MARKET - TOP WALLET ANALYSIS
+Generated: 2026-03-13 06:52:02 UTC
+======================================================================
+
+Top 20 Wallets by Win Rate (min 20 trades)
+----------------------------------------------------------------------
+
+#1: 0xb1e9410bcf7f21f32f38ead12c918605abd4d725
+    Trades:    43
+    Win Rate:  100.0%  (43W / 0L)
+    P&L:       $+7.63 USDC
+    Avg Pos:   $7.77
+    Trades/Day: 43.0
+    Avg Entry:  141s before resolution
+    Markets:   14
+
+#2: 0x9cc58c13f169af6faca2394da30042a04f0ec565
+    Trades:    49
+    Win Rate:  100.0%  (49W / 0L)
+    P&L:       $+2.13 USDC
+    Avg Pos:   $1.00
+    Trades/Day: 49.0
+    Avg Entry:  135s before resolution
+    Markets:   10
+
+#3: 0x04895657d3c2afebec8be4b6e60b9c56ad68ee4d
+    Trades:    44
+    Win Rate:  100.0%  (44W / 0L)
+    P&L:       $+20.94 USDC
+    Avg Pos:   $4.70
+    Trades/Day: 44.0
+    Avg Entry:  45s before resolution
+    Markets:   6
+
+#4: 0x297fbd45782af37d899015aebbc52437f3d55103
+    Trades:    40
+    Win Rate:  100.0%  (40W / 0L)
+    P&L:       $+18.64 USDC
+    Avg Pos:   $4.65
+    Trades/Day: 40.0
+    Avg Entry:  47s before resolution
+    Markets:   6
+
+#5: 0xca1136f0ba8a996e49655a3429ed8b0c623945fd
+    Trades:    111
+    Win Rate:  100.0%  (111W / 0L)
+    P&L:       $+32.82 USDC
+    Avg Pos:   $87.18
+    Trades/Day: 111.0
+    Avg Entry:  124s before resolution
+    Markets:   8
+
+#6: 0x53a0ef6fb89a5614d5dbad737d74c1037ccd1f8e
+    Trades:    104
+    Win Rate:  100.0%  (104W / 0L)
+    P&L:       $+32.30 USDC
+    Avg Pos:   $92.24
+    Trades/Day: 104.0
+    Avg Entry:  128s before resolution
+    Markets:   8
+
+#7: 0x6b562649742bd5cb3a031037374651bc7096cb87
+    Trades:    20
+    Win Rate:  100.0%  (20W / 0L)
+    P&L:       $+6.11 USDC
+    Avg Pos:   $29.69
+    Trades/Day: 20.0
+    Avg Entry:  76s before resolution
+    Markets:   6
+
+#8: 0x88f17731836942b533f33958a302fb4c31bad3d0
+    Trades:    25
+    Win Rate:  100.0%  (25W / 0L)
+    P&L:       $+6.11 USDC
+    Avg Pos:   $6.78
+    Trades/Day: 25.0
+    Avg Entry:  193s before resolution
+    Markets:   9
+
+#9: 0x679c22f5d9b8d1216acbb7bf432960bf5a10afff
+    Trades:    33
+    Win Rate:  100.0%  (33W / 0L)
+    P&L:       $+6.64 USDC
+    Avg Pos:   $1.82
+    Trades/Day: 33.0
+    Avg Entry:  95s before resolution
+    Markets:   5
+
+#10: 0x912a58103662ebe2e30328a305bc33131eca0f92
+    Trades:    32
+    Win Rate:  100.0%  (32W / 0L)
+    P&L:       $+46.89 USDC
+    Avg Pos:   $21.87
+    Trades/Day: 32.0
+    Avg Entry:  84s before resolution
+    Markets:   5
+
+#11: 0xd7e1f446ed4f55675ab19b5025a339dd7ad7f354
+    Trades:    27
+    Win Rate:  100.0%  (27W / 0L)
+    P&L:       $+85.00 USDC
+    Avg Pos:   $42.96
+    Trades/Day: 27.0
+    Avg Entry:  222s before resolution
+    Markets:   6
+
+#12: 0xd26a07185f9075c541dc085e47c9bcbe9c8cc5ea
+    Trades:    21
+    Win Rate:  100.0%  (21W / 0L)
+    P&L:       $+12.02 USDC
+    Avg Pos:   $194.43
+    Trades/Day: 21.0
+    Avg Entry:  64s before resolution
+    Markets:   6
+
+#13: 0xeaf12455523b882488fe29cb6b81ba9dc7adc64e
+    Trades:    24
+    Win Rate:  100.0%  (24W / 0L)
+    P&L:       $+49.79 USDC
+    Avg Pos:   $166.79
+    Trades/Day: 24.0
+    Avg Entry:  249s before resolution
+    Markets:   4
+
+#14: 0xbcd5732808405131e2ed481efea993ad0567cee8
+    Trades:    21
+    Win Rate:  100.0%  (21W / 0L)
+    P&L:       $+3.15 USDC
+    Avg Pos:   $8.85
+    Trades/Day: 21.0
+    Avg Entry:  325s before resolution
+    Markets:   3
+
+#15: 0x0874bd7388e6d88b9184cbc6f153b32b88f408ff
+    Trades:    30
+    Win Rate:  100.0%  (30W / 0L)
+    P&L:       $+6.29 USDC
+    Avg Pos:   $14.46
+    Trades/Day: 30.0
+    Avg Entry:  256s before resolution
+    Markets:   5
+
+#16: 0xaad03b403c831d0a8b484abe59ac25188b49f61d
+    Trades:    54
+    Win Rate:  100.0%  (54W / 0L)
+    P&L:       $+119.45 USDC
+    Avg Pos:   $207.34
+    Trades/Day: 54.0
+    Avg Entry:  183s before resolution
+    Markets:   4
+
+#17: 0x722beb62befdc30beafac5abae62d4683a6db7db
+    Trades:    26
+    Win Rate:  100.0%  (26W / 0L)
+    P&L:       $+5.80 USDC
+    Avg Pos:   $19.01
+    Trades/Day: 26.0
+    Avg Entry:  275s before resolution
+    Markets:   3
+
+#18: 0x58b420a2b86430fe145082e71cc11419901062e9
+    Trades:    23
+    Win Rate:  100.0%  (23W / 0L)
+    P&L:       $+21.18 USDC
+    Avg Pos:   $101.39
+    Trades/Day: 23.0
+    Avg Entry:  0s before resolution
+    Markets:   1
+
+#19: 0x751a2b86cab503496efd325c8344e10159349ea1
+    Trades:    24
+    Win Rate:  100.0%  (24W / 0L)
+    P&L:       $+180.14 USDC
+    Avg Pos:   $76.59
+    Trades/Day: 24.0
+    Avg Entry:  0s before resolution
+    Markets:   2
+
+#20: 0x336151559e8c8b048de5231dc8313e196b314363
+    Trades:    33
+    Win Rate:  100.0%  (33W / 0L)
+    P&L:       $+17.37 USDC
+    Avg Pos:   $57.95
+    Trades/Day: 33.0
+    Avg Entry:  0s before resolution
+    Markets:   1
+
+======================================================================
+STRADDLE STRATEGY DETECTION
+======================================================================
+
+Total straddle positions: 222
+In target range (0.20-0.40): 27
+
+Straddle Summary by Wallet:
+----------------------------------------------------------------------
+  0x67d9a541...2bb4  Straddles:   13  Net P&L: $    +29.63
+  0xa45fe11d...2429  Straddles:   13  Net P&L: $     +3.19
+  0xd07a22ef...fa94  Straddles:   11  Net P&L: $     -2.47
+  0x2eb5714f...f4d4  Straddles:   11  Net P&L: $   +430.63
+  0xd44e2993...b15e  Straddles:   10  Net P&L: $    +28.57
+  0x56bad0e7...11d7  Straddles:   10  Net P&L: $     -1.29
+  0x716445fe...9db6  Straddles:    9  Net P&L: $     -5.54
+  0x50a6d11e...e59e  Straddles:    9  Net P&L: $    +13.94
+  0x39636344...2b0b  Straddles:    9  Net P&L: $    +33.61
+  0x66c62566...b9f8  Straddles:    9  Net P&L: $     -0.86
+  0x0cf773a2...f03a  Straddles:    8  Net P&L: $    +19.62
+  0x36a70848...f03b  Straddles:    8  Net P&L: $     -7.65
+  0x690dc220...c438  Straddles:    8  Net P&L: $     -6.35
+  0xed86741e...78c7  Straddles:    8  Net P&L: $    -21.69
+  0x89207d19...4ca5  Straddles:    7  Net P&L: $    -15.14
+  0xd1ebe815...0f5c  Straddles:    7  Net P&L: $    -30.62
+  0xb6bcc1f6...fe8e  Straddles:    6  Net P&L: $   +176.38
+  0xd19ff177...c21f  Straddles:    6  Net P&L: $     -9.29
+  0x21fb7d64...4938  Straddles:    6  Net P&L: $     -1.41
+  0x0b1d46ff...3ec3  Straddles:    6  Net P&L: $    -19.68
